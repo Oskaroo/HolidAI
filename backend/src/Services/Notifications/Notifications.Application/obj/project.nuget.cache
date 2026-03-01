@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "d4XLwkGaIq4=",
+  "success": true,
+  "projectFilePath": "/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Notifications/Notifications.Application/Notifications.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/oskarmichalski/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

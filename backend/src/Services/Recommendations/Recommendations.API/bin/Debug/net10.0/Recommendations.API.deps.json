@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Recommendations.API/1.0.0": {
+        "dependencies": {
+          "Recommendations.Application": "1.0.0",
+          "Recommendations.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "Recommendations.API.dll": {}
+        }
+      },
+      "Recommendations.Application/1.0.0": {
+        "dependencies": {
+          "Recommendations.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Recommendations.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Recommendations.Domain/1.0.0": {
+        "runtime": {
+          "Recommendations.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Recommendations.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Recommendations.Application": "1.0.0",
+          "Recommendations.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Recommendations.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Recommendations.API/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Recommendations.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Recommendations.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Recommendations.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

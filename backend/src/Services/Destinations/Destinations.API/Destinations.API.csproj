@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HolidAI.Services.Destinations.API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Destinations.Application\Destinations.Application.csproj" />
+    <ProjectReference Include="..\Destinations.Infrastructure\Destinations.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

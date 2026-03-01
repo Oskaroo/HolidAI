@@ -1,0 +1,11 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/bin/Debug/net10.0/Identity.Domain.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/bin/Debug/net10.0/Identity.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/bin/Debug/net10.0/Identity.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/refint/Identity.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/Identity.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Domain/obj/Debug/net10.0/ref/Identity.Domain.dll

@@ -1,0 +1,15 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/bin/Debug/net10.0/Trips.Application.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/bin/Debug/net10.0/Trips.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/bin/Debug/net10.0/Trips.Application.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/bin/Debug/net10.0/Trips.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/bin/Debug/net10.0/Trips.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.csproj.AssemblyReference.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Ap.EC465D4D.Up2Date
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/refint/Trips.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/Trips.Application.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.Application/obj/Debug/net10.0/ref/Trips.Application.dll

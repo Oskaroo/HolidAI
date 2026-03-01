@@ -1,0 +1,15 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/bin/Debug/net10.0/Identity.Application.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/bin/Debug/net10.0/Identity.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/bin/Debug/net10.0/Identity.Application.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/bin/Debug/net10.0/Identity.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/bin/Debug/net10.0/Identity.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.csproj.AssemblyReference.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.59D253F8.Up2Date
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/refint/Identity.Application.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/Identity.Application.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/obj/Debug/net10.0/ref/Identity.Application.dll

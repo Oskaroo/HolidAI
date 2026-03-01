@@ -1,0 +1,11 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/bin/Debug/net10.0/Recommendations.Domain.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/bin/Debug/net10.0/Recommendations.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/bin/Debug/net10.0/Recommendations.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/refint/Recommendations.Domain.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/Recommendations.Domain.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Recommendations/Recommendations.Domain/obj/Debug/net10.0/ref/Recommendations.Domain.dll

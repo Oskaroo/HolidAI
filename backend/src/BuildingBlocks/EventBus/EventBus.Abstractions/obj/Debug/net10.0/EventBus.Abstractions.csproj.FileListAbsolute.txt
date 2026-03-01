@@ -1,0 +1,11 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/bin/Debug/net10.0/EventBus.Abstractions.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/bin/Debug/net10.0/EventBus.Abstractions.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/bin/Debug/net10.0/EventBus.Abstractions.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/refint/EventBus.Abstractions.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/EventBus.Abstractions.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/EventBus/EventBus.Abstractions/obj/Debug/net10.0/ref/EventBus.Abstractions.dll

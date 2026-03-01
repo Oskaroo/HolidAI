@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "T41fs13o/1U=",
+  "success": true,
+  "projectFilePath": "/Users/oskarmichalski/Desktop/HolidAI/backend/src/ApiGateways/HolidAI.ApiGateway/HolidAI.ApiGateway.csproj",
+  "expectedPackageFiles": [
+    "/Users/oskarmichalski/.nuget/packages/system.io.hashing/8.0.0/system.io.hashing.8.0.0.nupkg.sha512",
+    "/Users/oskarmichalski/.nuget/packages/yarp.reverseproxy/2.3.0/yarp.reverseproxy.2.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

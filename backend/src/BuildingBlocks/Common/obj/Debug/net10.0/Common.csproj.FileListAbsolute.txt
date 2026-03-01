@@ -1,0 +1,11 @@
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/bin/Debug/net10.0/Common.deps.json
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/bin/Debug/net10.0/Common.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/bin/Debug/net10.0/Common.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.AssemblyInfoInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.AssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.csproj.CoreCompileInputs.cache
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/refint/Common.dll
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/Common.pdb
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/BuildingBlocks/Common/obj/Debug/net10.0/ref/Common.dll
