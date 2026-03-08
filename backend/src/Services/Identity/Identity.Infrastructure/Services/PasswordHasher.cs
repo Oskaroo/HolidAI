@@ -1,6 +1,6 @@
 using System.Security.Cryptography;
 using System.Text;
-using HolidAI.Services.Identity.Application.Ports;
+using HolidAI.Services.Identity.Application.Interfaces;
 
 namespace HolidAI.Services.Identity.Infrastructure.Services;
 

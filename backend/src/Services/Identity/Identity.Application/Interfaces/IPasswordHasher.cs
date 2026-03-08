@@ -1,4 +1,4 @@
-namespace HolidAI.Services.Identity.Application.Ports;
+namespace HolidAI.Services.Identity.Application.Interfaces;
 
 public interface IPasswordHasher
 {

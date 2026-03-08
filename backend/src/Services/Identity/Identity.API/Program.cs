@@ -1,4 +1,5 @@
 using HolidAI.Services.Identity.Application;
+using HolidAI.Services.Identity.Application.Models;
 using HolidAI.Services.Identity.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,6 +9,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure(builder.Configuration);
+
+builder.Services.Configure<AuthConfiguration>(builder.Configuration.GetSection("Jwt"));
 
 var app = builder.Build();
 

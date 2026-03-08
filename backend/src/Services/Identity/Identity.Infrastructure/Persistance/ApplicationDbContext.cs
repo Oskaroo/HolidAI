@@ -1,5 +1,6 @@
 using System.Linq.Expressions;
 using System.Reflection;
+using HolidAI.Services.Identity.Application.Interfaces;
 using HolidAI.Services.Identity.Domain.Common;
 using HolidAI.Services.Identity.Domain.Common.Enums;
 using HolidAI.Services.Identity.Domain.Entities;
@@ -8,7 +9,7 @@ using Microsoft.EntityFrameworkCore.Query;
 
 namespace HolidAI.Services.Identity.Infrastructure.Persistance;
 
-public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : DbContext(options)
+public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : DbContext(options), IApplicationDbContext
 {
     public DbSet<User> Users { get; set; }
     
@@ -49,6 +50,9 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
 
         foreach (var et in modelBuilder.Model.GetEntityTypes())
         {
+            if (!typeof(BaseEntity).IsAssignableFrom(et.ClrType))
+                continue;
+            
             et.FindProperty(nameof(BaseEntity.CreatedAt))?.SetDefaultValueSql("CURRENT_TIMESTAMP");
             var parameter = Expression.Parameter(et.ClrType);
             var body = ReplacingExpressionVisitor

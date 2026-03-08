@@ -8,7 +8,6 @@ public class UserConfiguration : IEntityTypeConfiguration<User>
 {
     public void Configure(EntityTypeBuilder<User> builder)
     {
-        builder.ToTable("Users");
         builder.OwnsOne(u => u.Address, a =>
         {
             a.Property(x => x.Country).HasColumnName("Address_Country");

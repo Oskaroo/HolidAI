@@ -43,6 +43,9 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
 
         foreach (var et in modelBuilder.Model.GetEntityTypes())
         {
+            if (!typeof(BaseEntity).IsAssignableFrom(et.ClrType))
+                continue;
+            
             et.FindProperty(nameof(BaseEntity.CreatedAt))?.SetDefaultValueSql("CURRENT_TIMESTAMP");
             var parameter = Expression.Parameter(et.ClrType);
             var body = ReplacingExpressionVisitor

@@ -1,4 +1,5 @@
-using HolidAI.Services.Identity.Application.Ports;
+using HolidAI.Services.Identity.Application.Interfaces;
+using HolidAI.Services.Identity.Infrastructure.Identity;
 using HolidAI.Services.Identity.Infrastructure.Persistance;
 using HolidAI.Services.Identity.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
@@ -14,7 +15,8 @@ public static class DependencyInjection
         var connectionString = configuration.GetConnectionString("DefaultConnection");
         services.AddDbContext<ApplicationDbContext>(o => o.UseNpgsql(connectionString));
         services.AddScoped<IPasswordHasher, PasswordHasher>();
-        services.AddScoped<IUserRepository, UserRepository>();
+        services.AddScoped<IApplicationDbContext, ApplicationDbContext>();
+        services.AddScoped<IIdentityService, IdentityService>();
         return services;
     }
 }

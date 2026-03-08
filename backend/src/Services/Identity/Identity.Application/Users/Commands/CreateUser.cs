@@ -1,8 +1,8 @@
 using HolidAI.Services.Identity.Application.Dto;
+using HolidAI.Services.Identity.Application.Interfaces;
 using HolidAI.Services.Identity.Domain.Common.Enums;
 using HolidAI.Services.Identity.Domain.Common.ValueObjects;
 using MediatR;
-using HolidAI.Services.Identity.Application.Ports;
 using HolidAI.Services.Identity.Domain.Entities;
 
 namespace HolidAI.Services.Identity.Application.Users.Commands;
@@ -14,7 +14,7 @@ public class CreateUser
 
     public record Response(long Id);
 
-    public class Handler(IUserRepository userRepository, IPasswordHasher passwordHasher)
+    public class Handler(IApplicationDbContext dataContext, IPasswordHasher passwordHasher)
         : IRequestHandler<Command, Response>
     {
         public async Task<Response> Handle(Command request, CancellationToken cancellationToken)
@@ -27,7 +27,7 @@ public class CreateUser
             var user = new User(request.Username, request.Email,
                 hash, salt, request.Role, address);
 
-            await userRepository.AddAsync(user, cancellationToken);
+            await dataContext.Users.AddAsync(user, cancellationToken);
 
             return new Response(user.Id);
         }

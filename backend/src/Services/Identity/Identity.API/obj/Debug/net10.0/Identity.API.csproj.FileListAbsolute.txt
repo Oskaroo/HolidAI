@@ -136,3 +136,4 @@
 /Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
 /Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.API/obj/Debug/net10.0/Identity.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.API/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
