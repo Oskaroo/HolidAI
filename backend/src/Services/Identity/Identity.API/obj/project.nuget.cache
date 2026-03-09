@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "wfzAVore+fk=",
+  "dgSpecHash": "7C6NsqdIK34=",
   "success": true,
   "projectFilePath": "/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.API/Identity.API.csproj",
   "expectedPackageFiles": [
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mapster/7.4.0/mapster.7.4.0.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mapster.core/1.2.1/mapster.core.1.2.1.nupkg.sha512",

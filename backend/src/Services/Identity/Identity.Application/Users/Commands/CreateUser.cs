@@ -1,3 +1,4 @@
+using FluentValidation;
 using HolidAI.Services.Identity.Application.Dto;
 using HolidAI.Services.Identity.Application.Interfaces;
 using HolidAI.Services.Identity.Domain.Common.Enums;
@@ -30,6 +31,16 @@ public class CreateUser
             await dataContext.Users.AddAsync(user, cancellationToken);
 
             return new Response(user.Id);
+        }
+    }
+
+    public class FluentValidator : AbstractValidator<Command>
+    {
+        public FluentValidator()
+        {
+            RuleFor(c => c.Username).NotEmpty().MaximumLength(50);
+            RuleFor(c => c.Email).NotEmpty().EmailAddress();
+            RuleFor(c => c.Password).NotEmpty().MinimumLength(8);
         }
     }
 }

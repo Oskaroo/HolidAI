@@ -1,8 +1,8 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
+using HolidAI.Services.Identity.Application.Commons.Models;
 using HolidAI.Services.Identity.Application.Interfaces;
-using HolidAI.Services.Identity.Application.Models;
 using HolidAI.Services.Identity.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;

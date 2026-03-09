@@ -1,4 +1,4 @@
-using HolidAI.Services.Identity.Application.Models;
+using HolidAI.Services.Identity.Application.Commons.Models;
 
 namespace HolidAI.Services.Identity.Application.Interfaces;
 

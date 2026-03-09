@@ -1,4 +1,4 @@
-namespace HolidAI.Services.Identity.Application.Models;
+namespace HolidAI.Services.Identity.Application.Commons.Models;
 
 public class AuthConfiguration
 {

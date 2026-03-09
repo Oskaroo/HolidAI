@@ -7,6 +7,10 @@
     <RootNamespace>HolidAI.BuildingBlocks.Common</RootNamespace>
   </PropertyGroup>
 
-  <!-- Wspólne: wyjątki, extensions, health checks – bez logiki domenowej -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="MediatR" Version="14.0.0" />
+  </ItemGroup>
 
 </Project>

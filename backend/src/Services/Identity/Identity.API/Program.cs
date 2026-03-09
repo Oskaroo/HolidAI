@@ -1,10 +1,11 @@
+using HolidAI.BuildingBlocks.Common;
 using HolidAI.Services.Identity.Application;
-using HolidAI.Services.Identity.Application.Models;
+using HolidAI.Services.Identity.Application.Commons.Models;
 using HolidAI.Services.Identity.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddControllers();
+builder.Services.AddControllers(c => c.Filters.Add<ApiExceptionFilterAttribute>());
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();

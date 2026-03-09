@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "wSNyJtLcmP0=",
+  "dgSpecHash": "3D1p98sH99I=",
   "success": true,
   "projectFilePath": "/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Identity/Identity.Application/Identity.Application.csproj",
   "expectedPackageFiles": [
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mapster/7.4.0/mapster.7.4.0.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mapster.core/1.2.1/mapster.core.1.2.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mediatr/14.0.0/mediatr.14.0.0.nupkg.sha512",

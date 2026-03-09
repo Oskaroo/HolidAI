@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "qNATeVs99Ys=",
+  "dgSpecHash": "hY2ch34vC00=",
   "success": true,
   "projectFilePath": "/Users/oskarmichalski/Desktop/HolidAI/backend/src/Services/Trips/Trips.API/Trips.API.csproj",
   "expectedPackageFiles": [
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/Users/oskarmichalski/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mediatr/14.0.0/mediatr.14.0.0.nupkg.sha512",
     "/Users/oskarmichalski/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",

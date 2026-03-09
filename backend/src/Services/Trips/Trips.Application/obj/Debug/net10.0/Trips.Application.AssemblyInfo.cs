@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Trips.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f6a9fef9dd50fddfd44734b831b66b3aca4a57f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83f2051eeb05c5ae266ada452b481903bc4b1f1c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Trips.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Trips.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

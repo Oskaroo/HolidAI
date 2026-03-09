@@ -1,9 +1,10 @@
+using HolidAI.BuildingBlocks.Common;
 using HolidAI.Services.Trips.Application;
 using HolidAI.Services.Trips.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddControllers();
+builder.Services.AddControllers(c => c.Filters.Add<ApiExceptionFilterAttribute>());
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();
