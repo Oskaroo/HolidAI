@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HolidAI.BuildingBlocks.EventBus.Abstractions</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Abstrakcje eventów – współdzielone między serwisami (kontrakt bez implementacji) -->
+
+</Project>
