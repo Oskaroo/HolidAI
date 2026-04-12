@@ -10,6 +10,19 @@ public class OfferConfiguration : IEntityTypeConfiguration<Offer>
     {
         builder.ToTable("Offers");
 
+        // Get-only: bez jawnej rejestracji EF Core 10 może pominąć kolumny (PendingModelChangesWarning przy Migrate).
+        builder.Property(o => o.DepartureDate);
+        builder.Property(o => o.DurationDays);
+        builder.Property(o => o.HotelName);
+        builder.Property(o => o.HotelStars);
+        builder.Property(o => o.PassportRequired);
+        builder.Property(o => o.Price);
+        builder.Property(o => o.Currency);
+
+        builder.Property(o => o.Url)
+            .HasMaxLength(2048)
+            .IsRequired();
+
         builder.OwnsOne(o => o.Destination, d =>
         {
             d.Property(x => x.Country).HasColumnName("Destination_Country");

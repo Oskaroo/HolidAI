@@ -16,7 +16,8 @@ public class Offer : BaseEntity
         int hotelStars,
         bool passportRequired,
         decimal price,
-        string currency)
+        string currency,
+        string url)
     {
         Destination = destination ?? throw new ArgumentNullException(nameof(destination));
         DepartureDate = departureDate;
@@ -26,6 +27,9 @@ public class Offer : BaseEntity
         PassportRequired = passportRequired;
         Price = price >= 0 ? price : throw new ArgumentOutOfRangeException(nameof(price));
         Currency = currency ?? throw new ArgumentNullException(nameof(currency));
+        if (string.IsNullOrWhiteSpace(url))
+            throw new ArgumentException("Url cannot be empty.", nameof(url));
+        Url = url;
     }
 
     public Address Destination { get; }
@@ -36,4 +40,5 @@ public class Offer : BaseEntity
     public bool PassportRequired { get; }
     public decimal Price { get; }
     public string Currency { get; }
+    public string Url { get; private set; } = null!;
 }

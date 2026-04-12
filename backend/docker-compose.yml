@@ -11,6 +11,7 @@ services:
     depends_on:
       - identity
       - offers
+      - notifications
 
   identity:
     build:
@@ -51,6 +52,38 @@ services:
       timeout: 5s
       retries: 3
       start_period: 30s
+
+  notifications:
+    build:
+      context: .
+      dockerfile: src/Services/Notifications/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Docker
+      - ConnectionStrings__DefaultConnection=${NOTIFICATIONS_CONNECTION_STRING}
+      - Jwt__Secret=${JWT_SECRET}
+      - RabbitMQ__HostName=rabbitmq
+    ports:
+      - 5300:8080
+    depends_on:
+      database:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    ports:
+      - 5672:5672
+      - 15672:15672
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
 
   database:
     image: postgres:16

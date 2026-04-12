@@ -26,7 +26,8 @@ public class GetFavorites
         int HotelStars,
         bool PassportRequired,
         decimal Price,
-        string Currency);
+        string Currency,
+        string Url);
 
     public class Handler(IApplicationDbContext db) : IRequestHandler<Query, Response>
     {
@@ -55,6 +56,7 @@ public class GetFavorites
             offer.HotelStars,
             offer.PassportRequired,
             offer.Price,
-            offer.Currency);
+            offer.Currency,
+            offer.Url);
     }
 }

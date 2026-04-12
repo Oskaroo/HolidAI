@@ -14,7 +14,7 @@ public class AddToFavorites
 
     public record Response(long OfferId);
 
-    public class Handler(IApplicationDbContext db) : IRequestHandler<Command, Response>
+    public class Handler(IApplicationDbContext db, IOffersListCacheInvalidator listCache) : IRequestHandler<Command, Response>
     {
         public async Task<Response> Handle(Command request, CancellationToken cancellationToken)
         {
@@ -33,6 +33,7 @@ public class AddToFavorites
                 OfferId = request.OfferId
             });
             await db.SaveChangesAsync(cancellationToken);
+            await listCache.InvalidateAsync(cancellationToken);
             return new Response(request.OfferId);
         }
     }

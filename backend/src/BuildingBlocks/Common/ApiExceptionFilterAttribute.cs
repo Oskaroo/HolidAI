@@ -12,7 +12,8 @@ public class ApiExceptionFilterAttribute : ExceptionFilterAttribute
         { typeof(CustomValidationException), HandleValidationException },
         { typeof(NotFoundException), HandleNotFoundException },
         { typeof(ActionForbiddenException), HandleActionForbiddenException },
-        { typeof(UnauthorizedAccessException), HandleUnauthorizedAccessException }
+        { typeof(UnauthorizedAccessException), HandleUnauthorizedAccessException },
+        { typeof(InvalidOperationException), HandleInvalidOperationException }
     };
 
     public override void OnException(ExceptionContext context)
@@ -78,6 +79,19 @@ public class ApiExceptionFilterAttribute : ExceptionFilterAttribute
         })
         {
             StatusCode = StatusCodes.Status401Unauthorized
+        };
+    }
+
+    private static void HandleInvalidOperationException(ExceptionContext context)
+    {
+        context.Result = new ObjectResult(new ProblemDetails
+        {
+            Title = "Invalid operation.",
+            Status = StatusCodes.Status400BadRequest,
+            Detail = context.Exception.Message
+        })
+        {
+            StatusCode = StatusCodes.Status400BadRequest
         };
     }
 

@@ -29,7 +29,7 @@ W architekturze mikroserwisów (Microsoft, [Data sovereignty per microservice](h
 - Każdy mikroserwis **własny model domenowy i własna baza danych** („database per service” – [microservices.io](https://microservices.io/patterns/data/database-per-service.html)).
 - Dane serwisu są **prywatne** – inne serwisy korzystają z nich tylko przez **API** (REST/gRPC) lub **komunikację asynchroniczną** (kolejki, eventy).
 
-Dlatego w HolidAI serwisy są podzielone według **kontekstów biznesowych** (Identity, Trips, Destinations, Recommendations, Notifications), a nie według warstw technicznych.
+Dlatego w HolidAI serwisy są podzielone według **kontekstów biznesowych** (Identity, Offers, Destinations, Recommendations, Notifications), a nie według warstw technicznych.
 
 ---
 
@@ -63,21 +63,21 @@ backend/
 ### 3.3 `Services/`
 
 - **Co:** Jeden podfolder = jeden **Bounded Context** (jeden lub kilka projektów tworzących jeden mikroserwis).
-- **Struktura pojedynczego serwisu** (np. `Services/Trips/`) – warstwy zgodne z **Clean Architecture** i eBookiem Microsoft:
+- **Struktura pojedynczego serwisu** (np. `Services/Offers/`) – warstwy zgodne z **Clean Architecture** i eBookiem Microsoft:
 
 ```
-Services/Trips/
-├── Trips.API/                 # Warstwa prezentacji (HTTP) – punkt wejścia
-├── Trips.Domain/             # Model domenowy (encje, value objects, events)
-├── Trips.Application/        # (opcjonalnie) Use case’y, CQRS, porty
-└── Trips.Infrastructure/     # Baza, HTTP do innych serwisów, kolejki
+Services/Offers/
+├── Offers.API/                 # Warstwa prezentacji (HTTP) – punkt wejścia
+├── Offers.Domain/             # Model domenowy (encje, value objects, events)
+├── Offers.Application/        # Use case’y, CQRS, porty
+└── Offers.Infrastructure/   # Baza, Redis, integracje zewnętrzne
 ```
 
 - **Dlaczego tak:**
   - **API** – jedyna warstwa „na zewnątrz”; kontrolery, middleware, konfiguracja hosta.
   - **Domain** – bez zależności od frameworków i bazy; czysta logika biznesowa (DDD: agregaty, value objects, domain events).
   - **Application** – orkiestracja use case’ów, CQRS (Commands/Queries), handlery; zależności tylko do Domain i abstrakcji (interfejsów).
-  - **Infrastructure** – implementacje portów (np. `ITripRepository` → Entity Framework, wywołania HTTP, publikacja eventów).
+  - **Infrastructure** – implementacje portów (np. `DbContext` / repozytoria → Entity Framework, cache, publikacja eventów).
 
 Zależności kierują się **do środka**: API → Application → Domain; Infrastructure implementuje interfejsy z Application/Domain. (Clean Architecture, Uncle Bob; opis w eBooku Microsoft – „Implementing the microservice application layer using the Web API”.)
 
@@ -92,7 +92,7 @@ Zależności kierują się **do środka**: API → Application → Domain; Infra
 | **Domain**     | nic (zero zależności)    | —                          |
 | **Infrastructure** | Application, Domain  | —                          |
 
-**Między mikroserwisami:** żaden projekt w jednym serwisie **nie ma** referencji projektu z innego serwisu. Identity nie widzi Trips, Trips nie widzi Destinations itd. Komunikacja między serwisami odbywa się wyłącznie przez **HTTP/gRPC** (wywołania do API innego serwisu) lub **Event Bus** (asynchroniczne eventy). Dzięki temu serwisy można budować, wdrażać i skalować niezależnie.
+**Między mikroserwisami:** żaden projekt w jednym serwisie **nie ma** referencji projektu z innego serwisu. Identity nie widzi Offers, Offers nie widzi Destinations itd. Komunikacja między serwisami odbywa się wyłącznie przez **HTTP/gRPC** (wywołania do API innego serwisu) lub **Event Bus** (asynchroniczne eventy). Dzięki temu serwisy można budować, wdrażać i skalować niezależnie.
 
 ### 3.5 `Tests/`
 
@@ -108,7 +108,7 @@ Propozycja **kontekstów** (do doprecyzowania z product ownerem):
 | Serwis            | Bounded Context   | Odpowiedzialność (krótko)                    |
 |-------------------|-------------------|----------------------------------------------|
 | Identity          | Tożsamość / Auth  | Rejestracja, logowanie, JWT, profile podstawowe |
-| Trips             | Wycieczki         | Tworzenie wycieczek, rezerwacje, stan wycieczki |
+| Offers            | Oferty            | Katalog ofert wycieczek, ceny, linki, ulubione |
 | Destinations      | Katalog           | Destynacje, miejsca, ceny, dostępność        |
 | Recommendations   | Rekomendacje / AI | Propozycje wycieczek (Holid**AI**)          |
 | Notifications     | Powiadomienia     | E-mail, push, powiadomienia wewnętrzne       |

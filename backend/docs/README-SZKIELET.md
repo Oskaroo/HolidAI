@@ -24,11 +24,11 @@ backend/
         │   ├── Identity.Application
         │   ├── Identity.Domain
         │   └── Identity.Infrastructure
-        ├── Trips/                       # Bounded Context: Wycieczki
-        │   ├── Trips.API
-        │   ├── Trips.Application
-        │   ├── Trips.Domain
-        │   └── Trips.Infrastructure
+        ├── Offers/                      # Bounded Context: Oferty
+        │   ├── Offers.API
+        │   ├── Offers.Application
+        │   ├── Offers.Domain
+        │   └── Offers.Infrastructure
         ├── Destinations/                # Bounded Context: Katalog destynacji
         │   ├── Destinations.API
         │   ├── Destinations.Application
@@ -65,7 +65,7 @@ dotnet build HolidAI.Microservices.sln
 ## Uruchomienie pojedynczego serwisu (przykład)
 
 ```bash
-dotnet run --project src/Services/Trips/Trips.API/Trips.API.csproj
+dotnet run --project src/Services/Offers/Offers.API/Offers.API.csproj
 ```
 
 ## Dlaczego tak jest – źródła

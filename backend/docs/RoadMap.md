@@ -716,13 +716,13 @@ Kolejność sensowna dla projektu:
 Kierunek na teraz (stan po walidacji, JWT, Gateway)
 
 **Co masz:**
-- Identity + Trips + Gateway (YARP)
+- Identity + Offers + Gateway (YARP)
 - JWT auth, walidacja FluentValidation
 - PostgreSQL, user-secrets
 
 **Następne kroki (w kolejności):**
 
-1. **Docker** – skonteneryzuj Identity, Trips, Gateway, PostgreSQL; docker-compose do lokalnego uruchomienia
+1. **Docker** – skonteneryzuj Identity, Offers, Notifications, Gateway, PostgreSQL; docker-compose do lokalnego uruchomienia
 2. **Health checks** – endpoint `/health` w każdym API, sprawdzanie DB
 3. **OpenTelemetry** – traces, metryki, correlation id między serwisami
 4. **Resilience** – timeout, retry, circuit breaker przy wywołaniach między serwisami

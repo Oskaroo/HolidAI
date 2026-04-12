@@ -1,10 +1,14 @@
 using System.Reflection;
 using System.Text;
+using System.Text.Json.Serialization;
 using HolidAI.BuildingBlocks.Common;
 using HolidAI.Services.Offers.Application;
+using HolidAI.Services.Offers.API.HealthChecks;
 using HolidAI.Services.Offers.Infrastructure;
 using HolidAI.Services.Offers.Infrastructure.Persistance;
+using HolidAI.Services.Offers.Infrastructure.Persistance.Seeding;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using OpenTelemetry.Metrics;
@@ -18,7 +22,8 @@ if (!builder.Environment.IsProduction())
 
 var config = builder.Configuration;
 
-builder.Services.AddControllers(c => c.Filters.Add<ApiExceptionFilterAttribute>());
+builder.Services.AddControllers(c => c.Filters.Add<ApiExceptionFilterAttribute>())
+    .AddJsonOptions(o => o.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();
@@ -28,7 +33,8 @@ builder.Services.AddHealthChecks()
     .AddNpgSql(
         config.GetConnectionString("DefaultConnection")!,
         name: "database",
-        tags: ["ready"]);
+        tags: ["ready"])
+    .AddCheck<RedisHealthCheck>("redis", tags: ["ready"]);
 
 builder.Services.AddOpenTelemetry()
     .ConfigureResource(r => r.AddService("HolidAI.Offers"))
@@ -75,6 +81,9 @@ if (builder.Configuration.GetValue("ALLOW_MIGRATION", true))
 }
 
 if (app.Environment.IsDevelopment())
+    await OffersDataSeeder.SeedIfEmptyAsync(app.Services, app.Configuration);
+
+if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
@@ -84,5 +93,8 @@ app.UseAuthentication();
 app.UseAuthorization();
 app.MapControllers();
 app.MapHealthChecks("/health");
+app.MapHealthChecks(
+    "/health/ready",
+    new HealthCheckOptions { Predicate = r => r.Tags.Contains("ready") });
 
 app.Run();

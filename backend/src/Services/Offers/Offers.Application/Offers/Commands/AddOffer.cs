@@ -19,11 +19,12 @@ public class AddOffer
         int HotelStars,
         bool PassportRequired,
         decimal Price,
-        string Currency) : IRequest<Response>;
+        string Currency,
+        string Url) : IRequest<Response>;
 
     public record Response(long Id);
 
-    public class Handler(IApplicationDbContext db) : IRequestHandler<Command, Response>
+    public class Handler(IApplicationDbContext db, IOffersListCacheInvalidator listCache) : IRequestHandler<Command, Response>
     {
         public async Task<Response> Handle(Command request, CancellationToken cancellationToken)
         {
@@ -41,10 +42,12 @@ public class AddOffer
                 request.HotelStars,
                 request.PassportRequired,
                 request.Price,
-                request.Currency);
+                request.Currency,
+                request.Url);
 
             db.Offers.Add(offer);
             await db.SaveChangesAsync(cancellationToken);
+            await listCache.InvalidateAsync(cancellationToken);
             return new Response(offer.Id);
         }
     }

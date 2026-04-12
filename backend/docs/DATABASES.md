@@ -10,7 +10,7 @@ Zgodnie z wzorcem **database per service** ([microservices.io](https://microserv
 
 ## Gdzie jest connection string?
 
-Connection string jest w **projekcie API** danego serwisu (np. `Trips.API`), w plikach:
+Connection string jest w **projekcie API** danego serwisu (np. `Offers.API`), w plikach:
 
 - `appsettings.json` – wartość domyślna
 - `appsettings.Development.json` – nadpisuje w dev
@@ -24,7 +24,7 @@ Projekt **Infrastructure** nie ma własnego `appsettings` – dostaje connection
 | Serwis        | Nazwa bazy (dev)     | Connection string w API          |
 |---------------|----------------------|-----------------------------------|
 | Identity      | `HolidAI_IdentityDb`  | `ConnectionStrings:DefaultConnection` |
-| Trips         | `HolidAI_TripsDb`    | `ConnectionStrings:DefaultConnection` |
+| Offers        | `HolidAI_OffersDb`   | `ConnectionStrings:DefaultConnection` |
 | Destinations  | `HolidAI_DestinationsDb` | `ConnectionStrings:DefaultConnection` |
 | Recommendations | `HolidAI_RecommendationsDb` | `ConnectionStrings:DefaultConnection` |
 | Notifications | `HolidAI_NotificationsDb` | `ConnectionStrings:DefaultConnection` |
@@ -46,8 +46,8 @@ To tworzy bazę i tabele, jeśli nie istnieją. Nadaje się do wczesnego devu; w
 W katalogu projektu **API** (bo tam jest referencja do Infrastructure, który ma DbContext):
 
 ```bash
-dotnet ef migrations add InitialCreate --project src/Services/Trips/Trips.Infrastructure --startup-project src/Services/Trips/Trips.API
-dotnet ef database update --project src/Services/Trips/Trips.Infrastructure --startup-project src/Services/Trips/Trips.API
+dotnet ef migrations add InitialCreate --project src/Services/Offers/Offers.Infrastructure --startup-project src/Services/Offers/Offers.API
+dotnet ef database update --project src/Services/Offers/Offers.Infrastructure --startup-project src/Services/Offers/Offers.API
 ```
 
 Powtórz dla każdego serwisu (Identity, Destinations, Recommendations, Notifications), zmieniając ścieżki `--project` i `--startup-project`.
@@ -65,4 +65,4 @@ Bazy zostaną utworzone na serwerze z connection stringa z `appsettings` danego 
 1. Tak – zanim zaczniesz encje, potrzebujesz **zdecydować, które serwisy mają persystencję** (wszystkie powyżej mają już placeholder bazy).
 2. Connection stringi są **w każdym API** w `appsettings`; Infrastructure tylko je **wykorzystuje** przez DI.
 3. Bazy możesz **stworzyć** migracjami EF Core per serwis albo na start `EnsureCreated()` (tylko dev).
-4. W devie **jedna instancja SQL Servera, wiele baz** (HolidAI_IdentityDb, HolidAI_TripsDb, itd.) jest w porządku.
+4. W devie **jedna instancja PostgreSQL, wiele baz** (HolidAI_IdentityDb, HolidAI_OffersDb, itd.) jest w porządku.
