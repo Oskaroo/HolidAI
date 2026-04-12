@@ -41,6 +41,13 @@ services:
       - ASPNETCORE_ENVIRONMENT=Docker
       - ConnectionStrings__DefaultConnection=${OFFERS_CONNECTION_STRING}
       - Jwt__Secret=${JWT_SECRET}
+      - Redis__Host=${REDIS_HOST}
+      - Redis__Port=${REDIS_PORT:-6379}
+      - Redis__User=${REDIS_USER:-}
+      - Redis__Password=${REDIS_PASSWORD}
+      - Redis__Ssl=${REDIS_SSL:-false}
+      - Redis__SyncTimeoutMs=${REDIS_SYNC_TIMEOUT_MS:-180000}
+      - Redis__AsyncTimeoutMs=${REDIS_ASYNC_TIMEOUT_MS:-180000}
     ports:
       - 5200:8080
     depends_on:
